@@ -1,6 +1,6 @@
-# AI Ethics Over Time Analysis
+# AI Ethics Evolution (2017-2024)
 
-> **Data Analysis: Temporal Evolution of Ethical Considerations in AI Reports (2017-2024)**
+> **Data Analysis: Temporal Evolution of Ethical Considerations in AI Reports**
 
 2017년부터 2024년까지 주요 AI 보고서들(AI Now, AI Index, WEF Reports, State of AI)에서 윤리적 고려사항이 시간에 따라 어떻게 변화했는지를 정량적으로 분석한 데이터 분석 프로젝트입니다.
 
@@ -306,7 +306,7 @@ Similarity = cos(v1, v2) = (v1 · v2) / (||v1|| × ||v2||)
 ## 📂 프로젝트 구조
 
 ```
-ai-ethics-research/
+AI-Ethics-Evolution-2017-2024/
 ├── 인공지능_분석용.ipynb                      # 분석 노트북 (62개 그래프 포함)
 ├── 인공지능_분석용.py                          # Python 스크립트
 ├── 인공지능과 미래사회- 시간에 따른 윤리적 평가.pdf  # 분석 보고서 (28페이지)
