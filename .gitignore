@@ -1,0 +1,22 @@
+# Python
+*.pyc
+__pycache__/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data files (security - 원본 보고서 및 윤리 기준서)
+*.pdf
+*.txt
+
+# Virtual env
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
